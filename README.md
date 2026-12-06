@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Victor Bărbuță 👋</h1>
 
 <p align="center">
-  <strong>Cybersecurity Student · Security Tool Developer · Entrepreneur</strong>
+  <strong>Cybersecurity Student · Security Tool Developer</strong>
 </p>
 
 <p align="center">
