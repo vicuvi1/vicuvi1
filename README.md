@@ -1,18 +1,30 @@
 <h1 align="center">Hi, I'm Victor Bărbuță 👋</h1>
 
 <p align="center">
-  <strong>Information Security student at UTM · I build security tools that catch real attacks</strong><br>
-  Looking for a <strong>SOC / Blue Team internship</strong> · Chișinău, Moldova · on-site, hybrid or remote
+  <strong>Cybersecurity Student · Security Tool Developer · Entrepreneur</strong>
 </p>
 
 <p align="center">
-  <a href="https://victor-barbuta.vercel.app"><img src="https://img.shields.io/badge/CV-victor--barbuta.vercel.app-5ce1e6?style=for-the-badge&logo=googlechrome&logoColor=black" alt="My CV website"></a>
-  <a href="mailto:victor.barbuta@outlook.com"><img src="https://img.shields.io/badge/Email-victor.barbuta%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email me"></a>
-  <a href="https://tryhackme.com/p/vicuvi1"><img src="https://img.shields.io/badge/TryHackMe-Top%203%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe: top 3%"></a>
+  Co-Founder &amp; CEO at <a href="https://venylabs.com">Veny Labs</a>
 </p>
 
 <p align="center">
-  <a href="https://tryhackme.com/p/vicuvi1"><img src="https://tryhackme-badges.s3.amazonaws.com/vicuvi1.png" alt="TryHackMe badge" height="88"></a>
+  Building security tools, developing software and exploring defensive cybersecurity.
+</p>
+
+<p align="center">
+  <a href="https://victor-barbuta.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-19858B?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/victor-barbuta-a0b69b2b9/"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://venylabs.com"><img src="https://img.shields.io/badge/VENY%20LABS-333333?style=for-the-badge" alt="Veny Labs"></a>
+  <a href="mailto:victor.barbuta@outlook.com"><img src="https://img.shields.io/badge/EMAIL-52525B?style=for-the-badge" alt="Email"></a>
+  <a href="https://tryhackme.com/p/vicuvi1"><img src="https://img.shields.io/badge/TRYHACKME-212C42?style=for-the-badge" alt="TryHackMe"></a>
+</p>
+
+---
+
+<p align="center">
+  Open to SOC Analyst &amp; Blue Team internship opportunities.<br>
+  Information Security student at UTM · Chișinău, Moldova · on-site, hybrid or remote
 </p>
 
 ---
