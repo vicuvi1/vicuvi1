@@ -31,18 +31,20 @@
 
 ## 🛡️ Security tools I built
 
-Every tool below works today, has tests and CI, and three of them run live in your browser.
+Hands-on defensive security projects with demos, investigation write-ups and documented limitations. See each repository for its current tests and validation.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### [🎣 PhishLens](https://github.com/vicuvi1/phishlens)
-**Phishing email analyzer.** Drop a suspicious email and see in one second *why* it's phishing: SPF/DKIM/DMARC, look-alike domains, QR-code phishing, macros, HTML smuggling, mapped to MITRE ATT&CK. Runs 100% in the browser.
+**Email-investigation workbench.** Inspect sender and authentication claims, look-alike domains, links, QR destinations and attachment indicators; export an evidence-backed analyst handoff. Analysis runs locally by default in the browser or CLI.
+
+**Limits:** authentication headers are claims, not cryptographic verification. External Spanish text-only evaluation showed very low phishing recall; a low score must never close a case automatically. [Evaluation & measured failures](https://github.com/vicuvi1/phishlens/blob/main/docs/evaluation/README.md).
 
 <a href="https://vicuvi1.github.io/phishlens/"><img src="https://raw.githubusercontent.com/vicuvi1/phishlens/main/docs/demo.gif" alt="PhishLens demo"></a>
 
-**[▶ Live demo](https://vicuvi1.github.io/phishlens/)** · JavaScript · zero dependencies · 24 tests
+**[▶ Live demo](https://vicuvi1.github.io/phishlens/)** · JavaScript · browser + CLI · 95 automated tests
 
 </td>
 <td width="50%" valign="top">
@@ -52,7 +54,7 @@ Every tool below works today, has tests and CI, and three of them run live in yo
 
 <a href="https://vicuvi1.github.io/wintrace/"><img src="https://raw.githubusercontent.com/vicuvi1/wintrace/main/docs/demo.gif" alt="WinTrace demo"></a>
 
-**[▶ Live demo](https://vicuvi1.github.io/wintrace/)** · JavaScript · EVTX · Active Directory · 17 tests
+**[▶ Live demo](https://vicuvi1.github.io/wintrace/)** · JavaScript · EVTX · Active Directory · 22 tests
 
 </td>
 </tr>
@@ -60,11 +62,11 @@ Every tool below works today, has tests and CI, and three of them run live in yo
 <td width="50%" valign="top">
 
 ### [🔎 SiteSentry](https://github.com/vicuvi1/SiteSentry)
-**Passive website security scanner.** Grades HTTPS, TLS, headers, cookies, CORS and SPF/DMARC from A+ to F and writes the fix. I used it on 100 popular websites: **only 31% earn an A**.
+**Passive website security scanner.** Grades HTTPS, TLS, headers, cookies, CORS and SPF/DMARC from A+ to F and writes the fix. I used it on 100 popular websites: **only 31% earn an A or better**.
 
 <a href="https://vicuvi1.github.io/SiteSentry/"><img src="https://raw.githubusercontent.com/vicuvi1/SiteSentry/main/docs/img/report-dark.png" alt="SiteSentry report"></a>
 
-**[▶ Project page & research](https://vicuvi1.github.io/SiteSentry/)** · Python · 103 tests · CI gate
+**[▶ Project page & research](https://vicuvi1.github.io/SiteSentry/)** · Python · 105 tests · CI gate
 
 </td>
 <td width="50%" valign="top">
